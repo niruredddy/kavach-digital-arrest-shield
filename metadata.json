@@ -1,0 +1,11 @@
+{
+  "name": "Kavach — Real-Time Digital Arrest & Scam Intervention Shield",
+  "description": "Emergency real-time scam and Digital Arrest intervention shield for elderly parents, first-time smartphone users, and students.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
