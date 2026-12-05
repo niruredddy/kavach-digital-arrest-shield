@@ -1,4 +1,5 @@
 # Kavach — Real-Time Digital Arrest & Scam Intervention Shield
+**Live Deployed App:** [https://kavach-digital-arrest-shield.onrender.com/]
 
 **Kavach** is an emergency, mobile-first web application built to protect elderly parents, first-time smartphone users, and students **while a terrifying scam call is happening right now** — stopping **"Stage 02: The Hook"** before any money, OTP, or personal data is lost.
 
@@ -59,7 +60,7 @@ No external files or setup are needed to experience all three emergency flows fr
 
 1. Install dependencies:
    ```bash
-   npm install
+   npm install --include=dev --legacy-peer-deps
    ```
 2. Configure your environment variable (see `.env.example`):
    ```bash
