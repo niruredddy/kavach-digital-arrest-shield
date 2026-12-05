@@ -15,18 +15,18 @@ export function AudioWaveform({
 }: AudioWaveformProps) {
   const bars = Array.from({ length: barCount }, (_, idx) => {
     const baseHeight = HEIGHT_PATTERN[idx % HEIGHT_PATTERN.length];
-    let colorClass = 'bg-emerald-400';
+    let colorClass = 'bg-emerald-600 dark:bg-emerald-400';
 
     if (variant === 'advice') {
       const ratio = idx / Math.max(1, barCount - 1);
-      if (ratio < 0.28) colorClass = 'bg-sky-300';
-      else if (ratio < 0.55) colorClass = 'bg-emerald-300';
-      else if (ratio < 0.8) colorClass = 'bg-amber-300';
-      else colorClass = 'bg-rose-400';
+      if (ratio < 0.28) colorClass = 'bg-sky-600 dark:bg-sky-300';
+      else if (ratio < 0.55) colorClass = 'bg-emerald-600 dark:bg-emerald-300';
+      else if (ratio < 0.8) colorClass = 'bg-amber-600 dark:bg-amber-300';
+      else colorClass = 'bg-rose-600 dark:bg-rose-400';
     } else if (variant === 'scammer') {
-      colorClass = idx % 3 === 0 ? 'bg-rose-400' : 'bg-red-500';
+      colorClass = idx % 3 === 0 ? 'bg-rose-600 dark:bg-rose-400' : 'bg-red-600 dark:bg-red-500';
     } else {
-      colorClass = idx % 2 === 0 ? 'bg-emerald-400' : 'bg-teal-300';
+      colorClass = idx % 2 === 0 ? 'bg-emerald-600 dark:bg-emerald-400' : 'bg-teal-600 dark:bg-teal-300';
     }
 
     return {
